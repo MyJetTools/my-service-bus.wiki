@@ -11,5 +11,11 @@ To make it possible to publish messages with Blazing Fast performance, a TCP/IP 
 ## Packets:
 
 ### PING
+* PacketType=0
 * Direction: From Client to Server
+* Payload - empty
+
+### PONG
+* PacketType=1
+* Direction: From Server to Client
 * Payload - empty
